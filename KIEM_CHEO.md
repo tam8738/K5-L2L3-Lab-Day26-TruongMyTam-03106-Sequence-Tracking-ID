@@ -1,0 +1,11 @@
+# Biên bản kiểm chéo
+
+| Phase | Người kiểm → chủ khúc | Frame | Vật | Vấn đề | Đã sửa |
+|---|---|---|---|---|---|
+| Phase 1 | STT 1 (Hưng) → STT 2 (Tâm) | Frame 3 | 2 `Pedestrian` tại `(12.8, -7.5)` và `(35.2, -4.7)` | Kích thước chiều dài `dx` lệch quá 15% giữa STT 1 và STT 2 tại frame gối 3 | Đã sửa trong `nop_bai/p1/2.json` |
+| Phase 1 | STT 1 (Hưng) → STT 2 (Tâm) | Frame 4–7 | `Cyclist` làn giữa (`y ≈ 4.1`) và 2 `Pedestrian` vỉa hè trái (`y ≈ 8.1, 8.6`) | `Cyclist` chưa cập nhật vị trí ở frame 4 và thiếu khối ở frame 5–7; thiếu 2 `Pedestrian` đi bộ trên vỉa hè trái khi lộ rõ từ frame 4–7 | Đã sửa trong `nop_bai/p1/2.json` |
+| Phase 1 | STT 1 (Hưng) → STT 2 (Tâm) | Frame 4–7 | 2 `Pedestrian` mép phải (`y ≈ -8.26` và `y ≈ -7.48`) | Đã đi khuất ra ngoài mép phải khung hình camera 2D (lần lượt từ frame 4 và frame 7) nhưng vẫn còn giữ cuboid theo LiDAR | Đã sửa trong `nop_bai/p1/2.json` |
+| Phase 1 | STT 2 (Tâm) → STT 3 (Tài) | Frame 7–11 | Xe màu xanh đậm đi ngược chiều (`x ≈ 34.9 → 30.9, y ≈ 3.5`) | Đang gán lớp `Van` (báo `khác lớp` với `Car` của STT 2 ở frame gối 7 và STT 4 ở frame gối 11); tại frame 11 chiều rộng `dy` tăng vọt từ `2.01 m` lên `2.45 m` gây lệch kích thước > 15% | Chờ STT 3 đồng bộ sang `Car` theo `QUYET_DINH.md` và giữ `dy ≈ 2.01–2.07 m` |
+| Phase 1 | STT 2 (Tâm) → STT 3 (Tài) | Frame 9–11 | `Cyclist` đi ngược chiều (`x ≈ 20.4 → 18.3, y ≈ 4.1`) | Chiều dài `dx` nhảy từ `1.57–1.63 m` (frame 7–8) lên `2.18–2.22 m` (frame 9–11), vi phạm quy tắc kích thước Track không đổi (lưu ý: hướng `rz ≈ -172°` của STT 3 đã đúng chiều xe đạp, STT 4 đang vẽ ngược `0°` ở frame 11) | Chờ STT 3 chuẩn hóa `dx ≈ 1.57–1.65 m` |
+| Phase 1 | STT 2 (Tâm) → STT 3 (Tài) | Frame 9–11 | 2 `Pedestrian` vỉa hè trái (`x ≈ 23.1 → 23.7, y ≈ 8.1 & 8.6`) | Khối bị co quá nhỏ (`0.35 × 0.48 m` và `0.41 × 0.51 m`) so với kích thước thật của người đi bộ (`~0.58–0.62 × 0.65 m`), gây lỗi lệch kích thước > 15% tại frame gối 11 | Chờ STT 3 nới khít thân người |
+| Phase 1 | STT 2 (Tâm) → STT 3 (Tài) | Frame 7–11 | `Car` đỗ thứ 3 bên trái `(31.7, 6.3)` ở frame 11 & thuộc tính `occlusion` | `Car` ở `(31.7, 6.3)` có `dz = 1.25 m` bị thấp hơn xe thật (`~1.48 m`, gây lệch > 15% với STT 4); toàn bộ xe bị che khuất một phần/quá nửa trong khúc `7–11` đang để `occlusion = 0` thay vì `1` hoặc `2` | Chờ STT 3 cập nhật `dz` và `occlusion` |
