@@ -16,4 +16,4 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Pedestrian,Nam áo đen sát tường vỉa hè trái (y ≈ 8.6),4,20,2
 16,Car,Xe đỗ thứ 3 bên trái (31.7; 6.3) - khuất f17-20 hiện lại f21-24,11,24,3
 17,Car,Xe đỗ thứ 4 bên trái (39.4; 6.1),18,24,5
-20,Pedestrian,Người đi bộ nền xa bên phải xuất hiện ở frame 24,24,24,5
+20,Pedestrian,Người đi bộ nền xa bên phải (27.4; -2.8),24,24,5
