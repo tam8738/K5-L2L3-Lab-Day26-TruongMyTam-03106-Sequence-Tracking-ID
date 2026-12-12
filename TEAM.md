@@ -16,7 +16,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 |   2 | Trương Mỹ Tâm | 2A202603106 | tam8738@users.noreply.github.com | 3–7 | Chủ repo GitHub & Giữ guideline (`QUYET_DINH.md`) |
 |   3 | Nguyễn Thành Tài | 2A202603038 | 150049048+NTT19@users.noreply.github.com | 7–11 | Giữ sổ ID (`SO_ID.csv`) & điều phối `gid` |
 |   4 | Trần Thị Ngọc Ánh | 2A202603157 | 218186026+Ngocanh203@users.noreply.github.com | 11–16 | QC & Kiểm hướng/kích thước (`KIEM_CHEO.md`) |
-|   5 | Lương Quốc Việt | 2A202603127 | (cập nhật) | 16–24 | Viết báo cáo (`report/team/group_report.md`) & soát hồ sơ LMS |
+|   5 | Lương Quốc Việt | 2A202603127 | vietluong3107@users.noreply.github.com | 16–24 | Viết báo cáo (`report/team/group_report.md`) & soát hồ sơ LMS |
 
 ## Cá nhân
 
