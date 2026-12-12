@@ -3,7 +3,7 @@
 ## 1. Thông tin nhóm
 
 - Tên nhóm: ...
-- Số thành viên: ...
+- Số thành viên: 5
 - Thành viên, MSSV, khúc frame và vai trò: xem [TEAM.md](../../TEAM.md)
 
 ## 2. Quy trình phối hợp và hiệu chỉnh
@@ -18,8 +18,8 @@ Ghi số dòng trong `khac_biet_p1.csv` và `khac_biet_p2.csv` ở lần ghép �
 
 | Phase | Số dòng bất đồng ban đầu | Số dòng sau khi xử lý | Loại lỗi gặp nhiều nhất |
 |---|---:|---:|---|
-| Phase 1 (`khac_biet_p1.csv`) | ... | ... | ... |
-| Phase 2 (`khac_biet_p2.csv`) | ... | ... | ... |
+| Phase 1 (`khac_biet_p1.csv`) | 48 | 2 | Chỉ một người gán (23 dòng ở lần ghép đầu) |
+| Phase 2 (`khac_biet_p2.csv`) | 0 | 0 | Không có |
 
 ## 4. Ba ca khó nhất
 
