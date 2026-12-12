@@ -12,7 +12,7 @@ Số thứ tự (`STT`) trong bảng này phải khớp với tên tệp cá nh�
 
 | STT | Họ tên | MSSV | Email | Khúc (frame) | Vai trò |
 | --: | ------ | ---- | ----- | ------------ | ------- |
-|   1 | Phạm Hữu Hưng | 2A202603087 | (cập nhật) | 0–3 | Trưởng nhóm & Kỹ thuật ghép/kiểm (`TEAM.md`, `ghep.py`, `kiem_tra.py`) |
+|   1 | Phạm Hữu Hưng | 2A202603087 | 113239877+hungtun@users.noreply.github.com | 0–3 | Trưởng nhóm & Kỹ thuật ghép/kiểm (`TEAM.md`, `ghep.py`, `kiem_tra.py`) |
 |   2 | Trương Mỹ Tâm | 2A202603106 | tam8738@users.noreply.github.com | 3–7 | Chủ repo GitHub & Giữ guideline (`QUYET_DINH.md`) |
 |   3 | Nguyễn Thành Tài | 2A202603038 | (cập nhật) | 7–11 | Giữ sổ ID (`SO_ID.csv`) & điều phối `gid` |
 |   4 | Trần Thị Ngọc Ánh | 2A202603157 | (cập nhật) | 11–16 | QC & Kiểm hướng/kích thước (`KIEM_CHEO.md`) |
